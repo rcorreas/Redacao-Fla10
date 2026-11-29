@@ -3519,3 +3519,15 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Formato:** notícia — Campeonato Carioca 2027 / grupos, tabela básica e regulamento.
 - **Ângulo:** Flamengo no Grupo A, estreia contra o Boavista, confrontos com Botafogo e Fluminense na primeira fase, calendário básico, formato eliminatório e mudanças aprovadas pela FERJ.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+
+
+## Publicação confirmada — Coritiba x Flamengo: onde assistir pelo Brasileirão (28/11/2026)
+
+- **Estado:** publicada em 28/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Coritiba x Flamengo: onde assistir ao vivo, horário, escalações e arbitragem pelo Brasileirão*.
+- **URL pública:** https://fla10.news/noticias/coritiba-x-flamengo-onde-assistir-ao-vivo-horario-escalacoes-e-arbitragem-pelo-brasileirao
+- **Formato:** serviço de jogo — Campeonato Brasileiro de 2026, 37ª rodada.
+- **Partida:** Coritiba x Flamengo, domingo, 29/11/2026, às 16h (de Brasília), no Estádio Couto Pereira, em Curitiba.
+- **Transmissão registrada na matéria:** TV Globo e Premiere.
+- **Conteúdo:** contexto das equipes, prováveis escalações, desfalques, arbitragem, ficha técnica e resumo para IA.
+- **Registro editorial:** publicação confirmada pelo editor; pauta de Onde Assistir encerrada. A página pública foi aberta e conferida nesta atualização. A sincronização do vault local do Obsidian não foi verificada; o conteúdo do portal não foi alterado por esta operação.
