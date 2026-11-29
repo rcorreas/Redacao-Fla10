@@ -3542,3 +3542,14 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Representantes:** Samuel Lino, Léo Pereira, Léo Ortiz e Jorge Carrascal.
 - **Ângulo:** mobilização da torcida rubro-negra em torno dos quatro candidatos, especialmente Samuel Lino; referência à vitória de Arrascaeta na votação de 2025.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+
+
+## Publicação confirmada — Coritiba x Flamengo: pré-jogo do Brasileirão (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Coritiba x Flamengo: campeão brasileiro busca recorde histórico e Pedro mira artilharia no Couto Pereira*.
+- **URL pública:** https://fla10.news/noticias/coritiba-x-flamengo-campeao-brasileiro-busca-recorde-historico-e-pedro-mira-artilharia-no-couto-pereira
+- **Formato:** pré-jogo — Campeonato Brasileiro de 2026, 37ª rodada.
+- **Partida:** Coritiba x Flamengo, domingo, 29/11/2026, às 16h (de Brasília), no Estádio Couto Pereira, em Curitiba.
+- **Ângulo:** Flamengo já campeão busca ampliar a pontuação e alcançar uma campanha histórica; Pedro tenta chegar à artilharia do Brasileirão. Coritiba procura vaga na Copa Sul-Americana.
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
