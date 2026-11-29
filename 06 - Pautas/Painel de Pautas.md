@@ -3585,3 +3585,13 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Ângulo:** relato da partida, reação rubro-negra, destaques ofensivos e dificuldades para controlar a vantagem e proteger a defesa.
 - **Próximo compromisso:** Flamengo x Chapecoense, no Maracanã, pela última rodada, com entrega da taça ao campeão.
 - **Registro editorial:** publicação confirmada pelo editor; pauta de pós-jogo encerrada e incluída no histórico de publicações.
+
+
+## Publicação confirmada — Depois do Apito: Coritiba 2 x 2 Flamengo (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Depois do Apito: O campeonato não terminou, mas o Flamengo parece ter entrado em ritmo de descanso*.
+- **URL pública:** https://fla10.news/colunas/o-campeonato-nao-terminou-mas-o-flamengo-parece-ter-entrado-em-ritmo-de-descanso
+- **Formato:** crônica — Depois do Apito, assinada por Miguel Sampaio.
+- **Ângulo:** o campeonato ainda não terminou, mas o Flamengo campeão demonstra sinais de acomodação; a crônica aborda a responsabilidade competitiva para além da conquista.
+- **Registro editorial:** publicação confirmada; pauta encerrada e incluída no histórico.
