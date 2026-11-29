@@ -3531,3 +3531,14 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Transmissão registrada na matéria:** TV Globo e Premiere.
 - **Conteúdo:** contexto das equipes, prováveis escalações, desfalques, arbitragem, ficha técnica e resumo para IA.
 - **Registro editorial:** publicação confirmada pelo editor; pauta de Onde Assistir encerrada. A página pública foi aberta e conferida nesta atualização. A sincronização do vault local do Obsidian não foi verificada; o conteúdo do portal não foi alterado por esta operação.
+
+
+## Publicação confirmada — votação do Transfermarkt tem quatro representantes do Flamengo (28/11/2026)
+
+- **Estado:** publicada em 28/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Nação tem quatro representantes do Flamengo na votação do Transfermarkt; torcida faz campanha por Samuel Lino*.
+- **URL pública:** https://fla10.news/noticias/nacao-tem-quatro-representantes-do-flamengo-na-votacao-do-transfermarkt-torcida-faz-campanha-por-samuel-lino
+- **Formato:** notícia — votação do prêmio Jogador da Temporada do Transfermarkt.
+- **Representantes:** Samuel Lino, Léo Pereira, Léo Ortiz e Jorge Carrascal.
+- **Ângulo:** mobilização da torcida rubro-negra em torno dos quatro candidatos, especialmente Samuel Lino; referência à vitória de Arrascaeta na votação de 2025.
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
