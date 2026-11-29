@@ -997,7 +997,6 @@ Após a partida, a cobertura prevista compreende **cinco entregas separadas**:
 ## Confirmação editorial — pautas transferidas para quarta-feira, 28/10/2026
 
 Por solicitação do editor em 27/10, ficam confirmadas para amanhã, quarta-feira, 28/10/2026, as duas pautas que permanecem pendentes:
-
 1. **A defesa pode decidir o Brasileirão? Flamengo e Palmeiras chegam à reta final com números próximos** — análise comparativa; atualizar e validar os dados dos dois clubes com o mesmo recorte temporal e critérios equivalentes antes de redigir.
 2. **Reportagens Fla10 — Da base ao profissional: o caminho dos Garotos do Ninho** — debater recorte temporal, hipótese central e plano de apuração antes de autorizar a redação.
 
@@ -1999,7 +1998,6 @@ A pesquisa acadêmica reforça que a identificação com o clube, o comprometime
 - A página oficial do Flamengo lista jogos posteriores da equipe principal contra Coritiba e Chapecoense ainda sem data/horário confirmados; não gerar pauta com data presumida.
 - Datas do Carioca Feminino estão sujeitas a alteração, conforme ressalva da tabela divulgada pelo clube.
 
-
 ## Complemento obrigatório da agenda — pautas Onde Assistir
 
 **Correção editorial em 02/11/2026:** a agenda prospectiva anterior indicava em alguns itens a data prevista para a matéria Onde Assistir, mas não apresentava uma programação completa e explícita dessas pautas. A tabela abaixo passa a ser o controle operacional: cada evento gera uma pauta de serviço na véspera, além da cobertura no dia do jogo conforme a modalidade. A inclusão na agenda não significa que a matéria já esteja produzida ou publicada.
@@ -2997,8 +2995,7 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Título publicado:** *Flamengo x Athletico-PR: Rubro-Negro defende liderança no Maracanã antes de confronto direto com Palmeiras*.
 - **URL pública:** https://fla10.news/noticias/flamengo-x-athletico-pr-rubro-negro-defende-lideranca-no-maracana-antes-de-confronto-direto-com-palmeiras
 - **Formato:** pré-jogo analítico / serviço — 35ª rodada do Campeonato Brasileiro.
-- **Ângulo:** Flamengo defende a liderança com 76 pontos e três de vantagem sobre o Palmeiras; oito jogadores pendurados; preparação para o confronto direto de 21/11.
-- **Registro editorial:** publicação confirmada pelo editor; pauta de pré-jogo encerrada e incluída no histórico de publicações.
+- **Ângulo:** Flamengo defende a liderança com 76 pontos e três de vantagem sobre o Palmeiras; oito jogadores pendurados; preparação para o confronto direto de 21/11.- **Registro editorial:** publicação confirmada pelo editor; pauta de pré-jogo encerrada e incluída no histórico de publicações.
 
 ## Publicação confirmada — Gallardo confirma que Plata pediu para deixar o Equador e atacante volta ao Flamengo (18/11/2026)
 
@@ -3563,4 +3560,14 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Formato:** reportagem histórica — seção Flamengo na História.
 - **Ângulo:** trajetória de Lydia como multiatleta, participante da Phalange Feminina, pioneira na arbitragem de basquete e representante brasileira na embaixada dos Jogos Olímpicos de Los Angeles de 1932.
 - **Controle factual:** registrada a distinção entre representar a embaixada brasileira e competir como atleta olímpica; não se atribuiu a Lydia o título não comprovado de primeira atleta feminina do Flamengo.
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+
+## Publicação confirmada — Flamengo planeja 2027 sem definir o comando do futebol (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Flamengo é campeão, mas começa a planejar 2027 sem definir o comando do futebol*.
+- **URL pública:** https://fla10.news/noticias/mesmo-campeao-flamengo-comeca-a-planejar-2027-sem-conseguir-definir-o-comando-do-futebol
+- **Formato:** notícia / análise de gestão — planejamento do futebol profissional para 2027.
+- **Ângulo:** indefinição sobre a continuidade de Leonardo Jardim e José Boto; discussão de mudanças no organograma do departamento de futebol; saída de Andrii Fedchenkov, chefe de scouting, para o Liverpool; e renovações pendentes de Pedro e Léo Pereira. O texto sustenta que a definição do comando e das responsabilidades é necessária antes da montagem do elenco para 2027.
+- **Controle de redundância:** matéria distinta da publicação de 24/11/2026 sobre o futuro de Leonardo Jardim. O novo recorte inclui Boto, a estrutura executiva, scouting e renovações do elenco.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
