@@ -3616,3 +3616,14 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Formato:** vídeo — registro dos gols rubro-negros no empate por 2 a 2 com o Coritiba, pela 37ª rodada do Campeonato Brasileiro de 2026.
 - **Gols do Flamengo:** Pedro, de pênalti, e Samuel Lino.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+
+
+## Publicação confirmada — Análise tática: Coritiba 2 x 2 Flamengo (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Coritiba explora os espaços do Flamengo, mas não consegue conter a reação rubro-negra*.
+- **URL pública:** https://fla10.news/raio-x/coritiba-explora-os-espacos-do-flamengo-mas-nao-consegue-conter-a-reacao-rubro-negra
+- **Formato:** Raio-X / análise tática — Campeonato Brasileiro de 2026, 37ª rodada.
+- **Eixos:** estruturas iniciais em 4-3-3; compactação e transições rápidas do Coritiba; posse rubro-negra e dificuldades de pressão e recomposição; impacto das entradas de Samuel Lino e Jorginho; duelo entre volume ofensivo e proteção defensiva.
+- **Conclusão editorial:** o Flamengo encontrou soluções para atacar e virou o placar, mas voltou a expor problemas na transição defensiva; o Coritiba foi eficiente ao explorar os espaços, embora tenha sofrido para conter o volume rubro-negro.
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
