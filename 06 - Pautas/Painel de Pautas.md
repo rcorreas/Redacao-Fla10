@@ -3627,3 +3627,15 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Eixos:** estruturas iniciais em 4-3-3; compactação e transições rápidas do Coritiba; posse rubro-negra e dificuldades de pressão e recomposição; impacto das entradas de Samuel Lino e Jorginho; duelo entre volume ofensivo e proteção defensiva.
 - **Conclusão editorial:** o Flamengo encontrou soluções para atacar e virou o placar, mas voltou a expor problemas na transição defensiva; o Coritiba foi eficiente ao explorar os espaços, embora tenha sofrido para conter o volume rubro-negro.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+
+
+## Publicação confirmada — Flamengo x Palmeiras: onde assistir à Copinha Feminina (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Flamengo x Palmeiras: onde assistir ao vivo, horário e informações da Copinha Feminina*.
+- **URL pública:** https://fla10.news/noticias/flamengo-x-palmeiras-onde-assistir-ao-vivo-horario-e-informacoes-da-copinha-feminina
+- **Formato:** serviço de jogo — Onde Assistir, pela terceira e última rodada do Grupo A da Copinha Feminina 2026.
+- **Partida:** Palmeiras x Flamengo, segunda-feira, 30/11/2026, às 21h (de Brasília), no Estádio do Canindé, em São Paulo.
+- **Transmissão:** TV Brasil e canal Paulistão no YouTube; a jornada da TV Brasil começa às 20h45.
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+- **Ficha:** [[2026-11-29 - Flamengo x Palmeiras - onde assistir Copinha Feminina]].
