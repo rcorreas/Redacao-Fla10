@@ -1125,3 +1125,17 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 
 - **Arquivos atualizados:** ficha editorial, Painel de Pautas e Log de Atualizações.
 - Alterações realizadas no GitHub, branch `main`.
+
+
+## 2026-11-28 — Publicação confirmada: votação do Transfermarkt tem quatro representantes do Flamengo
+
+- O editor confirmou a publicação da matéria **“Nação tem quatro representantes do Flamengo na votação do Transfermarkt; torcida faz campanha por Samuel Lino”**.
+- **URL pública:** https://fla10.news/noticias/nacao-tem-quatro-representantes-do-flamengo-na-votacao-do-transfermarkt-torcida-faz-campanha-por-samuel-lino
+- Criada a ficha editorial `06 - Pautas/2026-11-28 - Flamengo - votação Transfermarkt.md`, com status publicada, confirmação explícita e URL pública.
+- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta.
+- **Formato:** notícia — votação do prêmio Jogador da Temporada do Transfermarkt.
+- **Representantes rubro-negros:** Samuel Lino, Léo Pereira, Léo Ortiz e Jorge Carrascal.
+- **Ângulo:** campanha da torcida, com destaque para Samuel Lino, e retrospecto da vitória de Arrascaeta em 2025.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
+
+- **Commits:** ficha `a308c6e379a0d9d28f8bf4d6de001e78ed9b12be`; Painel `074ae6a7b9b7170a452b5d7519256bfc217ad7aa`.
