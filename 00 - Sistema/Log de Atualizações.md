@@ -997,8 +997,7 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 ## 2026-11-07 — Publicação confirmada: Flamengo x Bahia feminino (Onde Assistir)
 - O editor confirmou a publicação da matéria **“Flamengo x Bahia: onde assistir ao vivo, horário e informações da semifinal da Copa do Brasil Feminina”**.
 - **URL:** https://fla10.news/noticias/flamengo-marica-x-bahia-onde-assistir-ao-vivo-horario-e-informacoes-da-semifinal-da-copa-do-brasil-feminina
-- Criada a ficha editorial `06 - Pautas/2026-11-07 - Flamengo x Bahia - Onde assistir Copa do Brasil Feminina.md`, com status `publicada`, confirmação de publicação, URL, serviço, contexto e ressalvas factuais.
-- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta de serviço.
+- Criada a ficha editorial `06 - Pautas/2026-11-07 - Flamengo x Bahia - Onde assistir Copa do Brasil Feminina.md`, com status `publicada`, confirmação de publicação, URL, serviço, contexto e ressalvas factuais.- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta de serviço.
 - Serviço registrado: SporTV como transmissão e ge como acompanhamento em tempo real; não foi encontrada confirmação oficial de cobertura pela FlamengoTV na programação consultada.
 - Alterações realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo do portal não foi alterado por esta operação.
 
@@ -1161,4 +1160,15 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - **Formato:** reportagem histórica — seção Flamengo na História.
 - **Ângulo:** trajetória multiesportiva, Phalange Feminina, pioneirismo na arbitragem de basquete e representação brasileira na embaixada dos Jogos Olímpicos de Los Angeles de 1932.
 - **Controle factual:** a matéria diferencia a representação na embaixada da participação como atleta olímpica.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
+
+## 2026-11-29 — Publicação confirmada: Flamengo planeja 2027 sem definir o comando do futebol
+
+- O editor confirmou a publicação da matéria **“Flamengo é campeão, mas começa a planejar 2027 sem definir o comando do futebol”**.
+- **URL pública:** https://fla10.news/noticias/mesmo-campeao-flamengo-comeca-a-planejar-2027-sem-conseguir-definir-o-comando-do-futebol
+- Criada a ficha editorial `06 - Pautas/2026-11-29 - Flamengo planeja 2027 sem definir comando do futebol.md`, com status publicada, confirmação explícita, URL, formato, ângulo e controle de redundância.
+- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta.
+- **Formato:** notícia / análise de gestão — planejamento do futebol profissional para 2027.
+- **Eixos registrados:** futuro de Leonardo Jardim e José Boto; possível reformulação do organograma; saída de Andrii Fedchenkov para o Liverpool; renovações de Pedro e Léo Pereira; definição de responsabilidades antes da montagem do elenco.
+- **Controle de redundância:** distinguir da matéria publicada em 24/11/2026 sobre o futuro de Leonardo Jardim; esta publicação amplia o recorte para comando, estrutura executiva, scouting e renovações.
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
