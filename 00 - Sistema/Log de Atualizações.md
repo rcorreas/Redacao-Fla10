@@ -1139,3 +1139,14 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
 
 - **Commits:** ficha `a308c6e379a0d9d28f8bf4d6de001e78ed9b12be`; Painel `074ae6a7b9b7170a452b5d7519256bfc217ad7aa`.
+
+
+## 2026-11-29 — Publicação confirmada: pré-jogo Coritiba x Flamengo
+
+- O editor confirmou a publicação da matéria **“Coritiba x Flamengo: campeão brasileiro busca recorde histórico e Pedro mira artilharia no Couto Pereira”**.
+- **URL pública:** https://fla10.news/noticias/coritiba-x-flamengo-campeao-brasileiro-busca-recorde-historico-e-pedro-mira-artilharia-no-couto-pereira
+- Criada a ficha editorial `06 - Pautas/2026-11-29 - Coritiba x Flamengo - pré-jogo.md`, com status publicada, confirmação explícita, URL e dados da partida.
+- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta.
+- **Formato:** pré-jogo — Campeonato Brasileiro de 2026, 37ª rodada.
+- **Ângulo:** Flamengo já campeão busca ampliar a pontuação e alcançar uma campanha histórica; Pedro tenta chegar à artilharia do Brasileirão. Coritiba procura vaga na Copa Sul-Americana.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
