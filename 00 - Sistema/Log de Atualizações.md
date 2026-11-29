@@ -1110,3 +1110,18 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - Atualizado o Painel de Pautas: a análise deixa de constar como rascunho pendente e passa ao histórico de publicações confirmadas.
 - **Formato:** análise jornalística pós-jogo — separada do pós-jogo factual, do Raio-X Tático e da crônica Depois do Apito.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada. A confirmação refere-se à publicação no site, não à sincronização do vault local do Obsidian.
+
+
+## Publicação confirmada — Coritiba x Flamengo: onde assistir pelo Brasileirão (28/11/2026)
+
+- **Estado:** publicada em 28/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Coritiba x Flamengo: onde assistir ao vivo, horário, escalações e arbitragem pelo Brasileirão*.
+- **URL pública:** https://fla10.news/noticias/coritiba-x-flamengo-onde-assistir-ao-vivo-horario-escalacoes-e-arbitragem-pelo-brasileirao
+- **Formato:** serviço de jogo — Campeonato Brasileiro de 2026, 37ª rodada.
+- **Partida:** Coritiba x Flamengo, domingo, 29/11/2026, às 16h (de Brasília), no Estádio Couto Pereira, em Curitiba.
+- **Transmissão registrada na matéria:** TV Globo e Premiere.
+- **Conteúdo:** contexto das equipes, prováveis escalações, desfalques, arbitragem, ficha técnica e resumo para IA.
+- **Registro editorial:** publicação confirmada pelo editor; pauta de Onde Assistir encerrada. A página pública foi aberta e conferida nesta atualização. A sincronização do vault local do Obsidian não foi verificada; o conteúdo do portal não foi alterado por esta operação.
+
+- **Arquivos atualizados:** ficha editorial, Painel de Pautas e Log de Atualizações.
+- Alterações realizadas no GitHub, branch `main`.
