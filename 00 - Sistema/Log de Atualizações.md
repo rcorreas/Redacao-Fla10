@@ -1217,3 +1217,14 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - **Partida:** Coritiba 2 x 2 Flamengo, pela 37ª rodada do Brasileirão 2026.
 - **Gols rubro-negros:** Pedro, de pênalti, e Samuel Lino.
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
+
+
+## 2026-11-29 — Publicação confirmada: análise tática Coritiba 2 x 2 Flamengo
+
+- O editor confirmou a publicação da análise tática **“Coritiba explora os espaços do Flamengo, mas não consegue conter a reação rubro-negra”**.
+- **URL pública:** https://fla10.news/raio-x/coritiba-explora-os-espacos-do-flamengo-mas-nao-consegue-conter-a-reacao-rubro-negra
+- Criada a ficha editorial `06 - Pautas/2026-11-29 - Coritiba x Flamengo - análise tática.md`, com status publicada, URL e eixos da análise.
+- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta de Raio-X Tático.
+- **Eixos registrados:** estruturas em 4-3-3; compactação e transições do Coritiba; posse e recomposição do Flamengo; impacto de Samuel Lino e Jorginho; falhas na proteção da vantagem; comparação dos setores e indicadores estatísticos.
+- **Leitura central:** o Flamengo encontrou soluções para atacar e virou, mas não protegeu a vantagem; o Coritiba explorou os espaços nas transições, embora tenha sofrido para conter o volume ofensivo rubro-negro.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
