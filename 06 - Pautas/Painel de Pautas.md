@@ -3595,3 +3595,14 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Formato:** crônica — Depois do Apito, assinada por Miguel Sampaio.
 - **Ângulo:** o campeonato ainda não terminou, mas o Flamengo campeão demonstra sinais de acomodação; a crônica aborda a responsabilidade competitiva para além da conquista.
 - **Registro editorial:** publicação confirmada; pauta encerrada e incluída no histórico.
+
+
+## Publicação confirmada — Análise jornalística: Coritiba 2 x 2 Flamengo (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Análise: Flamengo testa alternativas, reage no Couto Pereira, mas não consegue sustentar a vantagem*.
+- **URL pública:** https://fla10.news/noticias/analise-flamengo-testa-alternativas-reage-no-couto-pereira-mas-nao-consegue-sustentar-a-vantagem
+- **Formato:** análise jornalística pós-jogo — avaliação das escolhas de Leonardo Jardim, das oportunidades individuais, das posturas nos dois tempos e da gestão da vantagem.
+- **Eixos:** desempenho de jogadores acionados, incluindo Luiz Araújo e Anthony Valencia; impacto de Samuel Lino e Jorginho; reação após o primeiro tempo; dificuldades para proteger a virada; Pedro na disputa pela artilharia, com 21 gols.
+- **Contexto:** Coritiba 2 x 2 Flamengo, 37ª rodada do Brasileirão 2026; Flamengo chegou aos 81 pontos e já era campeão.
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
