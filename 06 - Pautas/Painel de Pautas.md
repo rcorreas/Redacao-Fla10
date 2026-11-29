@@ -3553,3 +3553,14 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Partida:** Coritiba x Flamengo, domingo, 29/11/2026, às 16h (de Brasília), no Estádio Couto Pereira, em Curitiba.
 - **Ângulo:** Flamengo já campeão busca ampliar a pontuação e alcançar uma campanha histórica; Pedro tenta chegar à artilharia do Brasileirão. Coritiba procura vaga na Copa Sul-Americana.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+
+
+## Publicação confirmada — Lydia von Ihering: Flamengo na História (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Lydia von Ihering: a rubro-negra que rompeu barreiras e ajudou a abrir caminho para as mulheres no esporte*.
+- **URL pública:** https://fla10.news/flahistoria/lydia-von-ihering-a-rubro-negra-que-rompeu-barreiras-e-ajudou-a-abrir-caminho-para-as-mulheres-no-esporte
+- **Formato:** reportagem histórica — seção Flamengo na História.
+- **Ângulo:** trajetória de Lydia como multiatleta, participante da Phalange Feminina, pioneira na arbitragem de basquete e representante brasileira na embaixada dos Jogos Olímpicos de Los Angeles de 1932.
+- **Controle factual:** registrada a distinção entre representar a embaixada brasileira e competir como atleta olímpica; não se atribuiu a Lydia o título não comprovado de primeira atleta feminina do Flamengo.
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
