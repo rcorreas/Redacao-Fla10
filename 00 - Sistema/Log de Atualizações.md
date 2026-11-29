@@ -1194,3 +1194,15 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - **Formato:** crônica Depois do Apito, assinada por Miguel Sampaio.
 - **Ângulo:** crítica à perda de urgência competitiva do campeão, mesmo com o campeonato ainda em andamento; a reação e a virada não foram suficientes para controlar o jogo e evitar o empate.
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
+
+
+## 2026-11-29 — Publicação confirmada: análise jornalística Coritiba 2 x 2 Flamengo
+
+- O editor confirmou a publicação da análise **“Análise: Flamengo testa alternativas, reage no Couto Pereira, mas não consegue sustentar a vantagem”**.
+- **URL pública:** https://fla10.news/noticias/analise-flamengo-testa-alternativas-reage-no-couto-pereira-mas-nao-consegue-sustentar-a-vantagem
+- Criada a ficha editorial `06 - Pautas/2026-11-29 - Coritiba x Flamengo - análise jornalística.md`, com status publicada, confirmação explícita e URL pública.
+- Atualizado o Painel de Pautas para registrar a publicação e encerrar a análise jornalística.
+- **Formato:** análise jornalística pós-jogo, distinta do pós-jogo factual e da crônica Depois do Apito.
+- **Eixos registrados:** alternativas de Leonardo Jardim; avaliação individual, incluindo Luiz Araújo e Anthony Valencia; mudanças de postura entre os tempos; impacto de Samuel Lino e Jorginho; dificuldade para sustentar a vantagem; Pedro com 21 gols na disputa pela artilharia.
+- **Contexto:** Coritiba 2 x 2 Flamengo, pela 37ª rodada do Brasileirão 2026; Flamengo chegou aos 81 pontos e já havia conquistado o título.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
