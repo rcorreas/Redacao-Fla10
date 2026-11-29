@@ -1183,3 +1183,14 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - **Resultado:** Coritiba 2 x 2 Flamengo, pela 37ª rodada do Campeonato Brasileiro de 2026. Josué e Tinga marcaram para o Coritiba; Pedro, de pênalti, e Samuel Lino fizeram os gols rubro-negros.
 - **Contexto registrado:** Flamengo chegou aos 81 pontos; Pedro alcançou 21 gols e igualou Kevin Viveros na disputa pela artilharia. A equipe virou o placar, mas sofreu o empate dois minutos depois.
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
+
+
+## 2026-11-29 — Publicação confirmada: Depois do Apito — Coritiba 2 x 2 Flamengo
+
+- O editor confirmou a publicação da crônica **“Depois do Apito: O campeonato não terminou, mas o Flamengo parece ter entrado em ritmo de descanso”**.
+- **URL pública:** https://fla10.news/colunas/o-campeonato-nao-terminou-mas-o-flamengo-parece-ter-entrado-em-ritmo-de-descanso
+- Criada a ficha editorial `06 - Pautas/2026-11-29 - Depois do Apito - Coritiba x Flamengo.md`.
+- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta.
+- **Formato:** crônica Depois do Apito, assinada por Miguel Sampaio.
+- **Ângulo:** crítica à perda de urgência competitiva do campeão, mesmo com o campeonato ainda em andamento; a reação e a virada não foram suficientes para controlar o jogo e evitar o empate.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
