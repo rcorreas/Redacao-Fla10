@@ -1150,3 +1150,15 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - **Formato:** pré-jogo — Campeonato Brasileiro de 2026, 37ª rodada.
 - **Ângulo:** Flamengo já campeão busca ampliar a pontuação e alcançar uma campanha histórica; Pedro tenta chegar à artilharia do Brasileirão. Coritiba procura vaga na Copa Sul-Americana.
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
+
+
+## 2026-11-29 — Publicação confirmada: Lydia von Ihering — Flamengo na História
+
+- O editor confirmou a publicação da reportagem **“Lydia von Ihering: a rubro-negra que rompeu barreiras e ajudou a abrir caminho para as mulheres no esporte”**.
+- **URL pública:** https://fla10.news/flahistoria/lydia-von-ihering-a-rubro-negra-que-rompeu-barreiras-e-ajudou-a-abrir-caminho-para-as-mulheres-no-esporte
+- Criada a ficha editorial `06 - Pautas/2026-11-29 - Lydia von Ihering - Flamengo na História.md`, com status publicada, confirmação explícita, URL e eixos da reportagem.
+- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta.
+- **Formato:** reportagem histórica — seção Flamengo na História.
+- **Ângulo:** trajetória multiesportiva, Phalange Feminina, pioneirismo na arbitragem de basquete e representação brasileira na embaixada dos Jogos Olímpicos de Los Angeles de 1932.
+- **Controle factual:** a matéria diferencia a representação na embaixada da participação como atleta olímpica.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
