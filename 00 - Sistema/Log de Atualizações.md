@@ -1206,3 +1206,14 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - **Eixos registrados:** alternativas de Leonardo Jardim; avaliação individual, incluindo Luiz Araújo e Anthony Valencia; mudanças de postura entre os tempos; impacto de Samuel Lino e Jorginho; dificuldade para sustentar a vantagem; Pedro com 21 gols na disputa pela artilharia.
 - **Contexto:** Coritiba 2 x 2 Flamengo, pela 37ª rodada do Brasileirão 2026; Flamengo chegou aos 81 pontos e já havia conquistado o título.
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
+
+
+## 2026-11-29 — Publicação confirmada: vídeo dos gols do Flamengo contra o Coritiba
+
+- O editor confirmou a publicação do vídeo **“Os gols do Flamengo no empate com o Coritiba”**.
+- **URL pública:** https://fla10.news/videos/os-gols-do-flamengo-no-empate-com-o-coritiba
+- Criada a ficha editorial `06 - Pautas/2026-11-29 - Vídeo - gols do Flamengo contra o Coritiba.md`, com status publicada, URL e identificação do conteúdo.
+- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta.
+- **Partida:** Coritiba 2 x 2 Flamengo, pela 37ª rodada do Brasileirão 2026.
+- **Gols rubro-negros:** Pedro, de pênalti, e Samuel Lino.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
