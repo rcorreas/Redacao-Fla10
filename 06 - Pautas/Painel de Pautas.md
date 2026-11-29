@@ -3571,3 +3571,17 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Ângulo:** indefinição sobre a continuidade de Leonardo Jardim e José Boto; discussão de mudanças no organograma do departamento de futebol; saída de Andrii Fedchenkov, chefe de scouting, para o Liverpool; e renovações pendentes de Pedro e Léo Pereira. O texto sustenta que a definição do comando e das responsabilidades é necessária antes da montagem do elenco para 2027.
 - **Controle de redundância:** matéria distinta da publicação de 24/11/2026 sobre o futuro de Leonardo Jardim. O novo recorte inclui Boto, a estrutura executiva, scouting e renovações do elenco.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+
+
+## Publicação confirmada — Coritiba 2 x 2 Flamengo: pós-jogo (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Flamengo reage, vira, mas sofre empate do Coritiba em jogo movimentado no Couto Pereira*.
+- **URL pública:** https://fla10.news/noticias/flamengo-reage-vira-mas-sofre-empate-do-coritiba-em-jogo-movimentado-no-couto-pereira
+- **Formato:** pós-jogo — Campeonato Brasileiro de 2026, 37ª rodada.
+- **Partida:** Coritiba 2 x 2 Flamengo, em 29/11/2026, no Couto Pereira.
+- **Gols:** Josué e Tinga, para o Coritiba; Pedro, de pênalti, e Samuel Lino, para o Flamengo.
+- **Contexto:** Flamengo já campeão chegou aos 81 pontos; Pedro alcançou 21 gols e igualou Kevin Viveros na disputa pela artilharia. O Rubro-Negro virou no segundo tempo, mas sofreu o empate dois minutos depois.
+- **Ângulo:** relato da partida, reação rubro-negra, destaques ofensivos e dificuldades para controlar a vantagem e proteger a defesa.
+- **Próximo compromisso:** Flamengo x Chapecoense, no Maracanã, pela última rodada, com entrega da taça ao campeão.
+- **Registro editorial:** publicação confirmada pelo editor; pauta de pós-jogo encerrada e incluída no histórico de publicações.
