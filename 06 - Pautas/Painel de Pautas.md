@@ -3606,3 +3606,13 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Eixos:** desempenho de jogadores acionados, incluindo Luiz Araújo e Anthony Valencia; impacto de Samuel Lino e Jorginho; reação após o primeiro tempo; dificuldades para proteger a virada; Pedro na disputa pela artilharia, com 21 gols.
 - **Contexto:** Coritiba 2 x 2 Flamengo, 37ª rodada do Brasileirão 2026; Flamengo chegou aos 81 pontos e já era campeão.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+
+
+## Publicação confirmada — Vídeo: os gols do Flamengo no empate com o Coritiba (29/11/2026)
+
+- **Estado:** publicado em 29/11/2026, conforme confirmação explícita do editor.
+- **Título publicado:** *Os gols do Flamengo no empate com o Coritiba*.
+- **URL pública:** https://fla10.news/videos/os-gols-do-flamengo-no-empate-com-o-coritiba
+- **Formato:** vídeo — registro dos gols rubro-negros no empate por 2 a 2 com o Coritiba, pela 37ª rodada do Campeonato Brasileiro de 2026.
+- **Gols do Flamengo:** Pedro, de pênalti, e Samuel Lino.
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
