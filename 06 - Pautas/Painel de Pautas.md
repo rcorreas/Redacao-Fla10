@@ -3639,3 +3639,17 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Transmissão:** TV Brasil e canal Paulistão no YouTube; a jornada da TV Brasil começa às 20h45.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
 - **Ficha:** [[2026-11-29 - Flamengo x Palmeiras - onde assistir Copinha Feminina]].
+
+
+## Publicação confirmada — Fluminense x Flamengo: onde assistir à final do Carioca Feminino (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação explícita do editor e URL fornecida.
+- **Título publicado:** *Fluminense x Flamengo: onde assistir à final do Carioca Feminino, horário e informações da decisão*.
+- **URL pública:** https://fla10.news/noticias/fluminense-x-flamengo-onde-assistir-a-final-do-carioca-feminino-horario-e-informacoes-da-decisao
+- **Formato:** serviço de jogo — Onde Assistir, final do Campeonato Carioca Feminino 2026, partida de volta.
+- **Partida:** Fluminense x Flamengo, segunda-feira, 30/11/2026, às 15h (de Brasília), no Estádio Marcelo Vieira, em Xerém, Duque de Caxias (RJ).
+- **Contexto:** segundo jogo da decisão após empate por 2 a 2 na partida de ida, em Maricá.
+- **Transmissão registrada:** FluTV e Flamengo TV, no YouTube.
+- **Conteúdo:** serviço de transmissão, contexto dos finalistas, prováveis escalações, arbitragem, ficha do jogo e resumo para IA.
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+- **Ficha:** [[2026-11-30 - Fluminense x Flamengo - onde assistir final Carioca Feminino]].
