@@ -51,3 +51,12 @@
 - **Formato:** Fla Tirinhas.
 - **Tema:** celebração do decacampeonato brasileiro do Flamengo.
 - **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
+
+## Galeria de Arte — publicação confirmada
+
+- **Data da publicação:** 03/12/2026.
+- **Estado:** publicada no Fla10 News, conforme confirmação explícita do editor.
+- **URL pública:** https://fla10.news/galeria/GYo8SMQbJ8CBJbs0lsGj
+- **Formato:** Galeria de Arte.
+- **Título e tema:** não informados na confirmação de publicação; mantidos sem inferência.
+- **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
