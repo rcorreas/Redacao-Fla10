@@ -41,3 +41,13 @@
 - **Contexto:** análise tática do empate por 0 a 0 entre Flamengo e Chapecoense, na última partida da temporada 2026.
 - **Eixos editoriais:** estrutura inicial em 4-3-3; bloco baixo da Chapecoense; circulação lenta da bola; inversões entre Samuel Lino e Bruno Henrique; isolamento de Pedro e ocupação da área; alterações no segundo tempo; dados de posse de bola, finalizações, escanteios e expectativa de gols; dificuldade de transformar domínio territorial em oportunidades claras.
 - **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
+
+## Fla Tirinhas — O peso das dez estrelas
+
+- **Data da publicação:** 03/12/2026.
+- **Estado:** publicada no Fla10 News, conforme confirmação explícita do editor.
+- **Título publicado:** *O peso das dez estrelas*.
+- **URL pública:** https://fla10.news/tirinhas/o-peso-das-dez-estrelas
+- **Formato:** Fla Tirinhas.
+- **Tema:** celebração do decacampeonato brasileiro do Flamengo.
+- **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
