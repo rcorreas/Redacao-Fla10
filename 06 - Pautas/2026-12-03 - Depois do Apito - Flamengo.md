@@ -70,3 +70,14 @@
 - **Formato:** Onde Assistir — Copinha Feminina.
 - **Informações centrais:** quartas de final em jogo único, marcada para 04/12/2026, às 17h (de Brasília), no Ceret, em São Paulo; transmissão pelo YouTube do Paulistão.
 - **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
+
+## Pós-jogo — Sesc RJ Flamengo x Pinheiros | Superliga Feminina
+
+- **Data da publicação:** 03/12/2026.
+- **Estado:** publicada no Fla10 News, conforme confirmação explícita do editor.
+- **Título publicado:** *Sesc RJ Flamengo vence o Pinheiros por 3 a 0 e mantém 100% de aproveitamento na Superliga*.
+- **URL pública:** https://fla10.news/noticias/sesc-rj-flamengo-vence-o-pinheiros-por-3-a-0-e-mantem-100-de-aproveitamento-na-superliga
+- **Formato:** pós-jogo — vôlei feminino / Superliga Feminina 2026/2027.
+- **Resultado:** Sesc RJ Flamengo 3 x 0 Pinheiros, com parciais de 25/11, 25/13 e 25/19, pela oitava rodada do primeiro turno.
+- **Contexto:** equipe de Bernardinho chegou à oitava vitória em oito jogos, alcançou 24 pontos e manteve a liderança isolada da competição.
+- **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
