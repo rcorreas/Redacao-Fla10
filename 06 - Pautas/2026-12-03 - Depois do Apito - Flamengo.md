@@ -30,3 +30,14 @@
 - **Contexto:** análise do empate por 0 a 0 com a Chapecoense na última rodada do Brasileirão de 2026, da atuação rubro-negra nos dois tempos, das substituições, da artilharia compartilhada de Pedro, da entrega da taça e da festa no Maracanã.
 - **Eixos editoriais:** desempenho em campo e dificuldade de converter domínio em gols; Pedro termina com 21 gols e divide a artilharia com Viveros; homenagem às vítimas do incêndio no Ninho do Urubu durante a entrada de Dyogo Alves; celebração do decacampeonato; coletiva de Bap e despedidas de Leonardo Jardim e José Boto; desafios da reorganização do futebol para 2027.
 - **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
+
+## Raio-X Tático — Flamengo x Chapecoense
+
+- **Data da publicação:** 03/12/2026.
+- **Estado:** publicada no Fla10 News, conforme confirmação explícita do editor.
+- **Título publicado:** *Flamengo controla a Chapecoense, mas lentidão e excesso de preciosismo travam o ataque*.
+- **URL pública:** https://fla10.news/raio-x/flamengo-controla-a-chapecoense-mas-lentidao-e-excesso-de-preciosismo-travam-o-ataque
+- **Formato:** Raio-X Tático.
+- **Contexto:** análise tática do empate por 0 a 0 entre Flamengo e Chapecoense, na última partida da temporada 2026.
+- **Eixos editoriais:** estrutura inicial em 4-3-3; bloco baixo da Chapecoense; circulação lenta da bola; inversões entre Samuel Lino e Bruno Henrique; isolamento de Pedro e ocupação da área; alterações no segundo tempo; dados de posse de bola, finalizações, escanteios e expectativa de gols; dificuldade de transformar domínio territorial em oportunidades claras.
+- **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
