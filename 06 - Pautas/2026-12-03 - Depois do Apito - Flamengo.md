@@ -19,3 +19,14 @@
 - **Formato:** vídeo.
 - **Contexto:** registro do momento em que a equipe do Flamengo ergueu a taça do décimo Campeonato Brasileiro, durante a celebração no Maracanã.
 - **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
+
+## Análise jornalística — Flamengo x Chapecoense
+
+- **Data da publicação:** 03/12/2026.
+- **Estado:** publicada no Fla10 News, conforme confirmação explícita do editor.
+- **Título publicado:** *Flamengo fecha temporada do deca com empate sem gols, festa no Maracanã e despedida de Jardim e Boto*.
+- **URL pública:** https://fla10.news/noticias/analise-flamengo-fecha-temporada-do-deca-com-empate-sem-gols-festa-no-maracana-e-despedida-de-jardim-e-boto
+- **Formato:** análise jornalística / pós-temporada.
+- **Contexto:** análise do empate por 0 a 0 com a Chapecoense na última rodada do Brasileirão de 2026, da atuação rubro-negra nos dois tempos, das substituições, da artilharia compartilhada de Pedro, da entrega da taça e da festa no Maracanã.
+- **Eixos editoriais:** desempenho em campo e dificuldade de converter domínio em gols; Pedro termina com 21 gols e divide a artilharia com Viveros; homenagem às vítimas do incêndio no Ninho do Urubu durante a entrada de Dyogo Alves; celebração do decacampeonato; coletiva de Bap e despedidas de Leonardo Jardim e José Boto; desafios da reorganização do futebol para 2027.
+- **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
