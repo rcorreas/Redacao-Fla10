@@ -60,3 +60,13 @@
 - **Formato:** Galeria de Arte.
 - **Título e tema:** não informados na confirmação de publicação; mantidos sem inferência.
 - **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
+
+## Onde Assistir — Flamengo/Maricá x Bragantino | Copinha Feminina
+
+- **Data da publicação:** 03/12/2026.
+- **Estado:** publicada no Fla10 News, conforme confirmação explícita do editor.
+- **Título publicado:** *Flamengo/Maricá x Bragantino: onde assistir ao vivo, horário e informações das quartas de final da Copinha Feminina*.
+- **URL pública:** https://fla10.news/noticias/flamengo-marica-x-bragantino-onde-assistir-ao-vivo-horario-e-informacoes-das-quartas-de-final-da-copinha-feminina
+- **Formato:** Onde Assistir — Copinha Feminina.
+- **Informações centrais:** quartas de final em jogo único, marcada para 04/12/2026, às 17h (de Brasília), no Ceret, em São Paulo; transmissão pelo YouTube do Paulistão.
+- **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
