@@ -8,3 +8,15 @@
 - **Enfoque:** reorganização do departamento de futebol após as saídas de José Boto e Leonardo Jardim; centralização das decisões em Bap; possível chegada de José María Gallego para a função de CEO; avaliação de outros profissionais e divisão de responsabilidades.
 - **Eixos editoriais:** autonomia dos executivos; distribuição de poder entre presidência, CEO e direção de futebol; escolha do novo treinador; impacto da estrutura no planejamento esportivo e financeiro de 2027.
 - **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
+
+---
+
+## Kaylane ganha projeção nacional e transforma aposta do Flamengo na base em realidade
+
+- **Data da publicação:** 04/12/2026.
+- **Estado:** publicada no Fla10 News, conforme confirmação explícita do editor.
+- **Título publicado:** *Kaylane ganha projeção nacional e transforma aposta do Flamengo na base em realidade*.
+- **URL pública:** https://fla10.news/noticias/kaylane-ganha-projecao-nacional-e-transforma-aposta-do-flamengo-na-base-em-realidade
+- **Formato:** notícia / reportagem — futebol feminino e formação de atletas.
+- **Enfoque:** projeção nacional de Kaylane e o desenvolvimento de uma aposta do Flamengo na formação de talentos.
+- **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
