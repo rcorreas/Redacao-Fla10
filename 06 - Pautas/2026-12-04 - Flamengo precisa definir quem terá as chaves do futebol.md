@@ -1,0 +1,10 @@
+# Flamengo precisa definir quem terá as chaves do futebol antes de começar 2027
+
+- **Data da publicação:** 04/12/2026.
+- **Estado:** publicada no Fla10 News, conforme confirmação explícita do editor.
+- **Título publicado:** *Flamengo precisa definir quem terá as chaves do futebol antes de começar 2027*.
+- **URL pública:** https://fla10.news/noticias/flamengo-precisa-definir-quem-tera-as-chaves-do-futebol-antes-de-comecar-2027
+- **Formato:** análise jornalística — planejamento e gestão do futebol do Flamengo para 2027.
+- **Enfoque:** reorganização do departamento de futebol após as saídas de José Boto e Leonardo Jardim; centralização das decisões em Bap; possível chegada de José María Gallego para a função de CEO; avaliação de outros profissionais e divisão de responsabilidades.
+- **Eixos editoriais:** autonomia dos executivos; distribuição de poder entre presidência, CEO e direção de futebol; escolha do novo treinador; impacto da estrutura no planejamento esportivo e financeiro de 2027.
+- **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
