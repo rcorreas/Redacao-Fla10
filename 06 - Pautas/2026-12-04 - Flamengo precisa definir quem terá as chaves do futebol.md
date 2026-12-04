@@ -20,3 +20,16 @@
 - **Formato:** notícia / reportagem — futebol feminino e formação de atletas.
 - **Enfoque:** projeção nacional de Kaylane e o desenvolvimento de uma aposta do Flamengo na formação de talentos.
 - **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
+
+---
+
+## Flamengo precisa preservar a espinha dorsal do time enquanto reorganiza o futebol
+
+- **Data da publicação:** 04/12/2026.
+- **Estado:** publicada no Fla10 News, conforme confirmação explícita do editor.
+- **Título publicado:** *Flamengo precisa preservar a espinha dorsal do time enquanto reorganiza o futebol*.
+- **URL pública:** https://fla10.news/noticias/flamengo-precisa-preservar-a-espinha-dorsal-do-time-enquanto-reorganiza-o-futebol
+- **Formato:** análise jornalística — planejamento do elenco para 2027.
+- **Enfoque:** necessidade de conciliar a reorganização do departamento de futebol com a continuidade do elenco campeão; negociações contratuais de Pedro, Léo Pereira e Rossi.
+- **Eixos editoriais:** preservação da base esportiva; renovações contratuais; transição após as saídas de José Boto e Leonardo Jardim; planejamento da temporada de 2027.
+- **Registro editorial:** publicação confirmada pelo editor; URL registrada no arquivo correspondente à data de publicação.
