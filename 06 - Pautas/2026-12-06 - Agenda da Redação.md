@@ -2,7 +2,7 @@
 
 ## Flamengo na História
 
-- [ ] **Matéria:** *Rondinele e o gol mais importante da história do Flamengo*.
+- [ ] **Matéria:** *Rondinelli e o gol mais importante da história do Flamengo*.
 - **Seção:** Flamengo na História.
 - **Data prevista:** domingo, 06/12/2026.
 - **Estado:** pauta programada; ainda não produzida nem publicada.
@@ -12,3 +12,5 @@
 
 - [x] **Pós-jogo:** *Flamengo abre vantagem, sofre virada e perde para o Nacional na semifinal da Liga Sul-Americana* — publicado em 06/12/2026.
   - **URL:** https://fla10.news/noticias/flamengo-abre-vantagem-sofre-virada-e-perde-para-o-nacional-na-semifinal-da-liga-sul-americana
+- [x] **Futebol de base:** *Flamengo vence o Fluminense e conquista a Copa Rio Sub-15 com campanha dominante* — publicado em 06/12/2026.
+  - **URL:** https://fla10.news/noticias/flamengo-vence-o-fluminense-e-conquista-a-copa-rio-sub-15-com-campanha-dominante
