@@ -17,3 +17,5 @@
   - **URL:** https://fla10.news/noticias/flamengo-vence-o-fluminense-e-conquista-a-copa-rio-sub-15-com-campanha-dominante
 - [x] **Onde assistir — Basquete:** *Flamengo x Brasília: onde assistir ao vivo, horário e informações da disputa pelo terceiro lugar da Liga Sul-Americana* — publicado em 06/12/2026.
   - **URL:** https://fla10.news/noticias/flamengo-x-brasilia-onde-assistir-ao-vivo-horario-e-informacoes-da-disputa-pelo-terceiro-lugar-da-liga-sul-americana
+- [x] **Vídeo:** *Entrevista de Rondinelli para o canal Fla Dez* — publicado em 06/12/2026.
+  - **URL:** https://fla10.news/videos/entrevista-de-rondinelli-para-o-canal-fla-dez
