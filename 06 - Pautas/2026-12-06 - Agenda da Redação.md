@@ -19,3 +19,5 @@
   - **URL:** https://fla10.news/noticias/flamengo-x-brasilia-onde-assistir-ao-vivo-horario-e-informacoes-da-disputa-pelo-terceiro-lugar-da-liga-sul-americana
 - [x] **Vídeo:** *Entrevista de Rondinelli para o canal Fla Dez* — publicado em 06/12/2026.
   - **URL:** https://fla10.news/videos/entrevista-de-rondinelli-para-o-canal-fla-dez
+- [x] **Vídeo:** *Rondinelli comentando o gol* — publicado em 06/12/2026.
+  - **URL:** https://fla10.news/videos/rondinelli-comentando-o-gol
