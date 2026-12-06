@@ -7,3 +7,8 @@
 - **Data prevista:** domingo, 06/12/2026.
 - **Estado:** pauta programada; ainda não produzida nem publicada.
 - **Orientação editorial:** apurar e contextualizar a trajetória de Rondinelli e o gol marcado na final do Campeonato Carioca de 1978, conhecido como um dos momentos mais emblemáticos da história rubro-negra. Conferir a cronologia, os personagens, o contexto da decisão e a dimensão histórica do gol antes da redação.
+
+## Publicações registradas
+
+- [x] **Pós-jogo:** *Flamengo abre vantagem, sofre virada e perde para o Nacional na semifinal da Liga Sul-Americana* — publicado em 06/12/2026.
+  - **URL:** https://fla10.news/noticias/flamengo-abre-vantagem-sofre-virada-e-perde-para-o-nacional-na-semifinal-da-liga-sul-americana
