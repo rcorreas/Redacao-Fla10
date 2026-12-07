@@ -21,3 +21,5 @@
   - **URL:** https://fla10.news/videos/entrevista-de-rondinelli-para-o-canal-fla-dez
 - [x] **Vídeo:** *Rondinelli comentando o gol* — publicado em 06/12/2026.
   - **URL:** https://fla10.news/videos/rondinelli-comentando-o-gol
+- [x] **Pós-jogo — Basquete:** *Flamengo reage no último quarto, vence o Brasília e conquista o bronze da Liga Sul-Americana* — publicado em 06/12/2026.
+  - **URL:** https://fla10.news/noticias/flamengo-reage-no-ultimo-quarto-vence-o-brasilia-e-conquista-o-bronze-da-liga-sul-americana
