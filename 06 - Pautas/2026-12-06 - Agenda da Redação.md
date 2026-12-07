@@ -23,3 +23,5 @@
   - **URL:** https://fla10.news/videos/rondinelli-comentando-o-gol
 - [x] **Pós-jogo — Basquete:** *Flamengo reage no último quarto, vence o Brasília e conquista o bronze da Liga Sul-Americana* — publicado em 06/12/2026.
   - **URL:** https://fla10.news/noticias/flamengo-reage-no-ultimo-quarto-vence-o-brasilia-e-conquista-o-bronze-da-liga-sul-americana
+- [x] **Vídeo — Basquete:** *Flamengo 106 x 95 Brasília — Flamengo medalha de prata* — publicado em 06/12/2026.
+  - **URL:** https://fla10.news/videos/flamengo-106-x-95-brasilia---flamengo-medalha-de-prata
