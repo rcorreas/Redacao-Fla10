@@ -7,3 +7,7 @@
 
 2. **Notícia — Copinha Feminina:** Copinha Feminina chega às semifinais com Flamengo e Fluminense na disputa pela hegemonia carioca.  
    URL: https://fla10.news/noticias/copinha-feminina-chega-as-semifinais-com-flamengo-e-fluminense-na-disputa-pela-hegemonia-carioca
+
+## Pendências de produção
+
+- **Onde Assistir — Vôlei:** Sesc RJ Flamengo x Gerdau Minas.
