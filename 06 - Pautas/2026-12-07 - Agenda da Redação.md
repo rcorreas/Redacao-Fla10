@@ -14,6 +14,5 @@
 4. **Notícia — Esportes Olímpicos:** Flamengo conquista bicampeonato da Liga Nacional de Polo Aquático Feminino.  
    URL: https://fla10.news/noticias/flamengo-conquista-bicampeonato-da-liga-nacional-de-polo-aquatico-feminino
 
-## Pendências de produção
-
-- **Onde Assistir — Vôlei:** Sesc RJ Flamengo x Gerdau Minas.
+5. **Onde Assistir — Vôlei:** Gerdau Minas x Sesc RJ Flamengo: onde assistir ao vivo, horário e informações do jogo pela Superliga.  
+   URL: https://fla10.news/noticias/gerdau-minas-x-sesc-rj-flamengo-onde-assistir-ao-vivo-horario-e-informacoes-do-jogo-pela-superliga
