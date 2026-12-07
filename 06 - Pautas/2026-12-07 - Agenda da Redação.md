@@ -11,6 +11,9 @@
 3. **Coluna — Opinião:** Flamengo precisa encontrar o seu Abel.  
    URL: https://fla10.news/colunas/o-flamengo-precisa-encontra-o-seu-abel
 
+4. **Notícia — Esportes Olímpicos:** Flamengo conquista bicampeonato da Liga Nacional de Polo Aquático Feminino.  
+   URL: https://fla10.news/noticias/flamengo-conquista-bicampeonato-da-liga-nacional-de-polo-aquatico-feminino
+
 ## Pendências de produção
 
 - **Onde Assistir — Vôlei:** Sesc RJ Flamengo x Gerdau Minas.
