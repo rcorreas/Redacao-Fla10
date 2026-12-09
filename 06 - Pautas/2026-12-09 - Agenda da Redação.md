@@ -5,6 +5,9 @@
 - [x] **Pós-jogo — Copinha Feminina:** *Flamengo perde nos pênaltis para a Ferroviária e se despede da Copinha Feminina na semifinal* — publicado em 09/12/2026.
   - **URL:** https://fla10.news/noticias/flamengo-perde-nos-penaltis-para-a-ferroviaria-e-se-despede-da-copinha-feminina-na-semifinal
 
+- [x] **Matéria original — Reformulação do futebol:** *Flamengo perde Jardine e expõe dificuldade para definir o novo projeto do futebol* — publicado em 09/12/2026.
+  - **URL:** https://fla10.news/noticias/flamengo-perde-jardine-e-expoe-dificuldade-para-definir-o-novo-projeto-do-futebol
+
 ## Pendências de produção
 
 - **Onde Assistir — Basquete/NBB:** Mogi x Flamengo.
