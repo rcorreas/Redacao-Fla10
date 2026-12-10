@@ -11,6 +11,9 @@
 - [x] **Pós-jogo — Superliga Feminina:** *Sesc RJ Flamengo vence o Minas em Belo Horizonte e amplia vantagem na liderança da Superliga* — publicado em 09/12/2026.
   - **URL:** https://fla10.news/noticias/sesc-rj-flamengo-vence-o-minas-em-belo-horizonte-e-amplia-vantagem-na-lideranca-da-superliga
 
+- [x] **Onde Assistir — Basquete/NBB:** *Mogi x Flamengo: onde assistir ao vivo, horário e informações do jogo pelo NBB* — publicado em 09/12/2026.
+  - **URL:** https://fla10.news/noticias/mogi-x-flamengo-onde-assistir-ao-vivo-horario-e-informacoes-do-jogo-pelo-nbb
+
 ## Pendências de produção
 
-- **Onde Assistir — Basquete/NBB:** Mogi x Flamengo.
+Nenhuma pendência registrada.
