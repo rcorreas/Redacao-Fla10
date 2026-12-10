@@ -8,3 +8,10 @@
 ## Pendências de produção
 
 Nenhuma pendência registrada.
+
+- [x] **Matéria original — Categorias de base:** *Flamengo renova com Josmar e terá novo desafio: transformar artilheiro da base em opção para 2027* — publicado em 10/12/2026.
+  - **URL:** https://fla10.news/noticias/flamengo-renova-com-josmar-e-tera-novo-desafio-transformar-artilheiro-da-base-em-opcao-para-2027
+
+## Pendências de produção
+
+Nenhuma pendência registrada.
