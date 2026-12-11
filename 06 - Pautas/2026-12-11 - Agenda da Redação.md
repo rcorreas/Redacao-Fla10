@@ -26,6 +26,12 @@
 - [x] **Raio-X Tático — Joaquín Papa:** *Raio-X Tático: Joaquín Papa aposta no jogo de posição, na pressão e em uma equipe protagonista no Flamengo* — publicado em 11/12/2026.
   - **URL:** https://fla10.news/raio-x/raio-x-tatico-joaquin-papa-aposta-no-jogo-de-posicao-na-pressao-e-em-uma-equipe-protagonista-no-flamengo
 
+- [x] **Onde Assistir — basquete:** *São José Basketball x Flamengo: onde assistir ao vivo, horário e informações do jogo pelo NBB* — publicado em 11/12/2026.
+  - **Partida:** São José Basketball x Flamengo, sábado, 12/12/2026, às 16h, no Ginásio Linneu de Moura, em São José dos Campos (SP).
+  - **Transmissão:** Xsports e Flamengo TV.
+  - **URL:** https://fla10.news/noticias/sao-jose-basketball-x-flamengo-onde-assistir-ao-vivo-horario-e-informacoes-do-jogo-pelo-nbb
+  - **Ficha:** [[2026-12-11 - São José Basketball x Flamengo - onde assistir NBB]]
+
 ## Pautas de hoje
 
 _Nenhuma pauta pendente._
