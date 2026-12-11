@@ -17,14 +17,13 @@
 - [x] **Categorias de base — Sub-14:** *Flamengo Sub-14 fecha temporada invicta com cinco títulos e transforma domínio em desafio para 2027* — publicado em 11/12/2026.
   - **URL:** https://fla10.news/noticias/flamengo-sub-14-fecha-temporada-invicta-com-cinco-titulos-e-transforma-dominio-em-desafio-para-2027
 
+- [x] **Vôlei — Superliga B Feminina:** *Flamengo aposta na Superliga B como caminho de formação para o vôlei feminino* — publicado em 11/12/2026.
+  - **URL:** https://fla10.news/noticias/flamengo-aposta-na-superliga-b-como-caminho-de-formacao-para-o-volei-feminino
+
 ## Pautas de hoje
 
-- [ ] **Vôlei — Superliga B Feminina**
-  - **Título sugerido:** Flamengo inicia novo ciclo na Superliga B e amplia presença no vôlei feminino.
-  - **Eixo:** explicar o papel da equipe na estrutura do vôlei rubro-negro, os objetivos da participação e a relação entre formação, desenvolvimento de atletas e presença do clube em diferentes níveis da modalidade.
-  - **Contexto inicial:** estreia em 09/12, com derrota para o Pinhalense.
-  - **Apuração necessária antes da publicação:** consultar o clube sobre os objetivos esportivos, a composição do elenco e a estrutura do projeto. Distinguir a equipe da Superliga B do Sesc RJ Flamengo, que disputa a divisão principal.
+_Nenhuma pauta pendente._
 
 ## Pendências de produção
 
-- [ ] Buscar posicionamento do clube e informações complementares sobre o projeto da Superliga B.
+_Nenhuma pendência registrada._
