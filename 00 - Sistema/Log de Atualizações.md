@@ -1240,3 +1240,14 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - **Transmissão:** TV Brasil e canal Paulistão no YouTube; jornada da TV Brasil a partir das 20h45.
 - Dados de partida e transmissão conferidos em comunicados do Palmeiras e da Empresa Brasil de Comunicação.
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
+
+
+## 2026-12-11 — Publicação confirmada: São José Basketball x Flamengo — onde assistir ao NBB
+
+- O editor confirmou a publicação da matéria **“São José Basketball x Flamengo: onde assistir ao vivo, horário e informações do jogo pelo NBB”**.
+- **URL pública:** https://fla10.news/noticias/sao-jose-basketball-x-flamengo-onde-assistir-ao-vivo-horario-e-informacoes-do-jogo-pelo-nbb
+- Criada a ficha editorial `06 - Pautas/2026-12-11 - São José Basketball x Flamengo - onde assistir NBB.md`, com status publicada, confirmação explícita e URL pública.
+- Atualizados o Painel de Pautas e a agenda de 11/12/2026 para registrar a publicação e encerrar a pauta de serviço.
+- **Partida:** São José Basketball x Flamengo, sábado, 12/12/2026, às 16h (de Brasília), no Ginásio Linneu de Moura, em São José dos Campos (SP), pela nona rodada do primeiro turno do NBB CAIXA 2026/27.
+- **Transmissão:** Xsports e Flamengo TV, conforme programação da Liga Nacional de Basquete e tabela oficial.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
