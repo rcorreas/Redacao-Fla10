@@ -3653,3 +3653,15 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Conteúdo:** serviço de transmissão, contexto dos finalistas, prováveis escalações, arbitragem, ficha do jogo e resumo para IA.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
 - **Ficha:** [[2026-11-30 - Fluminense x Flamengo - onde assistir final Carioca Feminino]].
+
+
+## Publicação confirmada — São José Basketball x Flamengo: onde assistir ao NBB (11/12/2026)
+
+- **Estado:** publicada em 11/12/2026, conforme confirmação explícita do editor e URL fornecida.
+- **Título publicado:** *São José Basketball x Flamengo: onde assistir ao vivo, horário e informações do jogo pelo NBB*.
+- **URL pública:** https://fla10.news/noticias/sao-jose-basketball-x-flamengo-onde-assistir-ao-vivo-horario-e-informacoes-do-jogo-pelo-nbb
+- **Formato:** serviço de jogo — Onde Assistir, pela nona rodada do primeiro turno do NBB CAIXA 2026/27.
+- **Partida:** São José Basketball x Flamengo, sábado, 12/12/2026, às 16h (de Brasília), no Ginásio Linneu de Moura, em São José dos Campos (SP).
+- **Transmissão:** Xsports e Flamengo TV.
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+- **Ficha:** [[2026-12-11 - São José Basketball x Flamengo - onde assistir NBB]].
