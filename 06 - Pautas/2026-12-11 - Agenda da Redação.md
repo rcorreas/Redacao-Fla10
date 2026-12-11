@@ -23,6 +23,9 @@
 - [x] **Crônica — Joaquín Papa:** *Joaquín Papa no Flamengo: desconfiança é compreensível, mas o julgamento precisa esperar* — publicada em 11/12/2026.
   - **URL:** https://fla10.news/colunas/joaquin-papa-no-flamengo-desconfianca-e-compreensivel-mas-o-julgamento-precisa-esperar
 
+- [x] **Raio-X Tático — Joaquín Papa:** *Raio-X Tático: Joaquín Papa aposta no jogo de posição, na pressão e em uma equipe protagonista no Flamengo* — publicado em 11/12/2026.
+  - **URL:** https://fla10.news/raio-x/raio-x-tatico-joaquin-papa-aposta-no-jogo-de-posicao-na-pressao-e-em-uma-equipe-protagonista-no-flamengo
+
 ## Pautas de hoje
 
 _Nenhuma pauta pendente._
