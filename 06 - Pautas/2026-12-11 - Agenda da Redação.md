@@ -5,10 +5,10 @@
 - [x] **Boteco Fla10 — Voz do Torcedor:** *2026: o ano em que o Flamengo ganhou o campeonato, perdeu a paciência e deixou o botequim sem assunto para a segunda-feira* — publicado em 11/12/2026.
   - **URL:** https://fla10.news/voz-torcedor/2026-o-ano-em-que-o-flamengo-ganhou-o-campeonato-perdeu-a-paciencia-e-deixou-o-botequim-sem-assunto-para-a-segunda-feira
 
-## Pautas de hoje
+- [x] **Pós-jogo do basquete:** *Flamengo respira na NBB, reage no último quarto, derrota Mogi fora de casa e encerra série positiva do rival* — publicado em 11/12/2026.
+  - **URL:** https://fla10.news/noticias/flamengo-respira-na-nbb-reage-no-ultimo-quarto-derrota-mogi-fora-de-casa-e-encerra-serie-positiva-do-rival
 
-- [ ] **Pós-jogo do basquete**
-  - Produzir a cobertura após a partida, com resultado, destaques individuais e coletivos e impacto esportivo.
+## Pautas de hoje
 
 - [ ] **Análise institucional — orçamento de 2027**
   - **Título sugerido:** Orçamento de 2027 expõe divergências políticas e coloca gestão do Flamengo sob pressão.
@@ -26,5 +26,3 @@
 
 - [ ] Apurar e produzir a análise sobre o orçamento de 2027.
 - [ ] Buscar posicionamento do clube e informações complementares sobre o projeto da Superliga B.
-- [ ] Produzir o pós-jogo do basquete após a partida.
-
