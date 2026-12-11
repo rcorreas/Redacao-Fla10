@@ -11,6 +11,9 @@
 - [x] **Análise institucional — orçamento de 2027:** *Orçamento de 2027 expõe divergências políticas e coloca gestão do Flamengo sob pressão* — publicado em 11/12/2026.
   - **URL:** https://fla10.news/noticias/orcamento-de-2027-expoe-divergencias-politicas-e-coloca-gestao-do-flamengo-sob-pressao
 
+- [x] **Matéria original — contratos do elenco:** *Flamengo terá nove jogadores em último ano de contrato e precisará proteger o elenco campeão* — publicado em 11/12/2026.
+  - **URL:** https://fla10.news/noticias/flamengo-tera-nove-jogadores-em-ultimo-ano-de-contrato-e-precisara-proteger-o-elenco-campeao
+
 ## Pautas de hoje
 
 - [ ] **Vôlei — Superliga B Feminina**
