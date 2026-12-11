@@ -14,6 +14,9 @@
 - [x] **Matéria original — contratos do elenco:** *Flamengo terá nove jogadores em último ano de contrato e precisará proteger o elenco campeão* — publicado em 11/12/2026.
   - **URL:** https://fla10.news/noticias/flamengo-tera-nove-jogadores-em-ultimo-ano-de-contrato-e-precisara-proteger-o-elenco-campeao
 
+- [x] **Categorias de base — Sub-14:** *Flamengo Sub-14 fecha temporada invicta com cinco títulos e transforma domínio em desafio para 2027* — publicado em 11/12/2026.
+  - **URL:** https://fla10.news/noticias/flamengo-sub-14-fecha-temporada-invicta-com-cinco-titulos-e-transforma-dominio-em-desafio-para-2027
+
 ## Pautas de hoje
 
 - [ ] **Vôlei — Superliga B Feminina**
