@@ -8,13 +8,10 @@
 - [x] **Pós-jogo do basquete:** *Flamengo respira na NBB, reage no último quarto, derrota Mogi fora de casa e encerra série positiva do rival* — publicado em 11/12/2026.
   - **URL:** https://fla10.news/noticias/flamengo-respira-na-nbb-reage-no-ultimo-quarto-derrota-mogi-fora-de-casa-e-encerra-serie-positiva-do-rival
 
-## Pautas de hoje
+- [x] **Análise institucional — orçamento de 2027:** *Orçamento de 2027 expõe divergências políticas e coloca gestão do Flamengo sob pressão* — publicado em 11/12/2026.
+  - **URL:** https://fla10.news/noticias/orcamento-de-2027-expoe-divergencias-politicas-e-coloca-gestao-do-flamengo-sob-pressao
 
-- [ ] **Análise institucional — orçamento de 2027**
-  - **Título sugerido:** Orçamento de 2027 expõe divergências políticas e coloca gestão do Flamengo sob pressão.
-  - **Eixo:** analisar a dimensão política da administração rubro-negra e como as divergências sobre orçamento, endividamento, caixa da transição e contrato da Libra podem repercutir no ambiente institucional às vésperas do ciclo eleitoral de 2027.
-  - **Dados a conferir:** previsão de R$ 1,536 bilhão em receitas, déficit contábil de R$ 90 milhões e redução de R$ 70 milhões nas despesas.
-  - **Cuidado editorial:** separar números e decisões documentados das declarações e disputas retóricas entre Bap e Rodolfo Landim. Não repetir a pauta anterior sobre cortes e vendas; priorizar a dimensão política e administrativa.
+## Pautas de hoje
 
 - [ ] **Vôlei — Superliga B Feminina**
   - **Título sugerido:** Flamengo inicia novo ciclo na Superliga B e amplia presença no vôlei feminino.
@@ -24,5 +21,4 @@
 
 ## Pendências de produção
 
-- [ ] Apurar e produzir a análise sobre o orçamento de 2027.
 - [ ] Buscar posicionamento do clube e informações complementares sobre o projeto da Superliga B.
