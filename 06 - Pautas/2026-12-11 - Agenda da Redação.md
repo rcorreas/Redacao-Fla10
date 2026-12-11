@@ -20,6 +20,9 @@
 - [x] **Vôlei — Superliga B Feminina:** *Flamengo aposta na Superliga B como caminho de formação para o vôlei feminino* — publicado em 11/12/2026.
   - **URL:** https://fla10.news/noticias/flamengo-aposta-na-superliga-b-como-caminho-de-formacao-para-o-volei-feminino
 
+- [x] **Crônica — Joaquín Papa:** *Joaquín Papa no Flamengo: desconfiança é compreensível, mas o julgamento precisa esperar* — publicada em 11/12/2026.
+  - **URL:** https://fla10.news/colunas/joaquin-papa-no-flamengo-desconfianca-e-compreensivel-mas-o-julgamento-precisa-esperar
+
 ## Pautas de hoje
 
 _Nenhuma pauta pendente._
