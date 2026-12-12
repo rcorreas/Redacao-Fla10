@@ -1251,3 +1251,13 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - **Partida:** São José Basketball x Flamengo, sábado, 12/12/2026, às 16h (de Brasília), no Ginásio Linneu de Moura, em São José dos Campos (SP), pela nona rodada do primeiro turno do NBB CAIXA 2026/27.
 - **Transmissão:** Xsports e Flamengo TV, conforme programação da Liga Nacional de Basquete e tabela oficial.
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
+
+
+## 2026-12-12 — Publicação confirmada: análise sobre a reformulação do futebol do Flamengo
+
+- O editor confirmou a publicação da matéria **“Flamengo precisa transformar reformulação do futebol em um projeto, não apenas em uma troca de nomes”**.
+- **URL pública:** https://fla10.news/noticias/flamengo-precisa-transformar-reformulacao-do-futebol-em-um-projeto-nao-apenas-em-uma-troca-de-nomes
+- Criada a ficha editorial `06 - Pautas/2026-12-12 - Flamengo precisa transformar reformulação do futebol em projeto.md`, com data de publicação, status, URL, formato e enfoque.
+- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta.
+- **Formato:** análise editorial sobre a estrutura do departamento de futebol, a integração dos setores e a continuidade do planejamento esportivo para 2027.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
