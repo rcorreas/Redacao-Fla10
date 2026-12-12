@@ -3677,3 +3677,15 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Ângulo:** a chegada de Joaquín Papa e Eduardo Barroca precisa ser acompanhada por integração entre os departamentos, definição de responsabilidades e continuidade do planejamento esportivo para 2027.
 - **Ficha:** [[2026-12-12 - Flamengo precisa transformar reformulação do futebol em projeto]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+
+
+## Publicação confirmada — Flamengo perde valor com promessas da base e expõe falhas na transição para o profissional (12/12/2026)
+
+- **Estado:** publicada em 12/12/2026, conforme confirmação explícita do editor e URL fornecida.
+- **Título publicado:** *Flamengo perde valor com promessas da base e expõe falhas na transição para o profissional*.
+- **URL pública:** https://fla10.news/reportagens/flamengo-perde-valor-com-promessas-da-base-e-expoe-falhas-na-transicao-para-o-profissional
+- **Formato:** reportagem investigativa.
+- **Seção:** Reportagens.
+- **Ângulo:** desvalorização de jovens da base, baixo interesse europeu, qualidade da formação e gargalos na transição para o profissional.
+- **Ficha:** [[2026-12-12 - Flamengo perde valor com promessas da base]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
