@@ -1261,3 +1261,13 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta.
 - **Formato:** análise editorial sobre a estrutura do departamento de futebol, a integração dos setores e a continuidade do planejamento esportivo para 2027.
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
+
+
+## 2026-12-12 — Publicação confirmada: reportagem sobre a desvalorização das promessas da base
+
+- O editor confirmou a publicação da reportagem **“Flamengo perde valor com promessas da base e expõe falhas na transição para o profissional”**.
+- **URL pública:** https://fla10.news/reportagens/flamengo-perde-valor-com-promessas-da-base-e-expoe-falhas-na-transicao-para-o-profissional
+- Criada a ficha editorial `06 - Pautas/2026-12-12 - Flamengo perde valor com promessas da base.md`, com data, status, URL, formato e enfoque.
+- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta.
+- **Formato:** reportagem investigativa sobre a desvalorização de jovens formados no Ninho, o interesse de clubes europeus e os gargalos entre a formação e o futebol profissional.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
