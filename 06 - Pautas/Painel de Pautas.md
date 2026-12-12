@@ -3665,3 +3665,15 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Transmissão:** Xsports e Flamengo TV.
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
 - **Ficha:** [[2026-12-11 - São José Basketball x Flamengo - onde assistir NBB]].
+
+
+## Publicação confirmada — Flamengo precisa transformar reformulação do futebol em projeto (12/12/2026)
+
+- **Estado:** publicada em 12/12/2026, conforme confirmação explícita do editor e URL fornecida.
+- **Título publicado:** *Flamengo precisa transformar reformulação do futebol em um projeto, não apenas em uma troca de nomes*.
+- **URL pública:** https://fla10.news/noticias/flamengo-precisa-transformar-reformulacao-do-futebol-em-um-projeto-nao-apenas-em-uma-troca-de-nomes
+- **Formato:** análise editorial — gestão e planejamento do futebol profissional.
+- **Seção:** Clube.
+- **Ângulo:** a chegada de Joaquín Papa e Eduardo Barroca precisa ser acompanhada por integração entre os departamentos, definição de responsabilidades e continuidade do planejamento esportivo para 2027.
+- **Ficha:** [[2026-12-12 - Flamengo precisa transformar reformulação do futebol em projeto]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
