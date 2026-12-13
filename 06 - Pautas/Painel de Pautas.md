@@ -3689,3 +3689,14 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Ângulo:** desvalorização de jovens da base, baixo interesse europeu, qualidade da formação e gargalos na transição para o profissional.
 - **Ficha:** [[2026-12-12 - Flamengo perde valor com promessas da base]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
+
+
+## 2026-12-12 — Publicação confirmada: São José Basketball 81 x 80 Flamengo (pós-jogo NBB)
+
+- O editor confirmou a publicação da matéria **“Flamengo perde para o São José por 81 a 80 no NBB após decisão dramática na última bola”**.
+- **URL pública:** https://fla10.news/noticias/flamengo-perde-para-o-sao-jose-por-81-a-80-no-nbb-apos-decisao-dramatica-na-ultima-bola
+- Criada a ficha editorial `06 - Pautas/2026-12-12 - São José Basketball x Flamengo - pós-jogo NBB.md`, com data, status, URL, resultado e destaques.
+- **Resultado:** São José Basketball 81 x 80 Flamengo, no Ginásio Linneu de Moura, pela nona rodada do primeiro turno do NBB CAIXA 2026/27.
+- **Destaques:** Didi marcou 21 pontos e Yago anotou 17 pelo Flamengo; João Guimarães fez 15 pontos e converteu a cesta decisiva para o São José.
+- **Contexto:** partida decidida nos segundos finais; Yago teve a última tentativa rubro-negra, mas não converteu. Flamengo permaneceu em sexto lugar, com sete vitórias e quatro derrotas.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo do portal não foi alterado por esta operação.
