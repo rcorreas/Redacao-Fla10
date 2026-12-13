@@ -1271,3 +1271,13 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta.
 - **Formato:** reportagem investigativa sobre a desvalorização de jovens formados no Ninho, o interesse de clubes europeus e os gargalos entre a formação e o futebol profissional.
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo publicado no portal não foi alterado por esta operação.
+
+
+## 2026-12-12 — Publicação confirmada: São José Basketball 81 x 80 Flamengo (pós-jogo NBB)
+
+- Criada a ficha editorial `06 - Pautas/2026-12-12 - São José Basketball x Flamengo - pós-jogo NBB.md`, com status publicada e URL confirmada pelo editor.
+- Atualizado o Painel de Pautas para registrar o pós-jogo e encerrar a pauta.
+- **URL:** https://fla10.news/noticias/flamengo-perde-para-o-sao-jose-por-81-a-80-no-nbb-apos-decisao-dramatica-na-ultima-bola
+- **Resultado:** São José Basketball 81 x 80 Flamengo; partida decidida por cesta de João Guimarães nos segundos finais.
+- **Destaques:** Didi (21 pontos), Yago (17) e João Guimarães (15).
+- Alterações realizadas no GitHub, branch `main`. Sincronização do vault local do Obsidian não verificada.
