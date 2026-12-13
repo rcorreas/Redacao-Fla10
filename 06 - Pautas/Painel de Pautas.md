@@ -3700,3 +3700,15 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Destaques:** Didi marcou 21 pontos e Yago anotou 17 pelo Flamengo; João Guimarães fez 15 pontos e converteu a cesta decisiva para o São José.
 - **Contexto:** partida decidida nos segundos finais; Yago teve a última tentativa rubro-negra, mas não converteu. Flamengo permaneceu em sexto lugar, com sete vitórias e quatro derrotas.
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo do portal não foi alterado por esta operação.
+
+
+## Publicação confirmada — Flamengo x Realizar: pós-jogo da Superliga B Feminina (12/12/2026)
+
+- **Estado:** publicada em 12/12/2026, conforme confirmação explícita do editor e URL fornecida.
+- **Título publicado:** *Flamengo perde para o Realizar por 3 sets a 1 na Superliga B Feminina*.
+- **URL pública:** https://fla10.news/noticias/flamengo-perde-para-o-realizar-por-3-sets-a-1-na-superliga-b-feminina
+- **Formato:** notícia pós-jogo — segunda rodada da Superliga B Feminina 2026/27.
+- **Resultado:** Realizar/FUPES 3 x 1 Flamengo; parciais de 25/14, 21/25, 25/8 e 25/11.
+- **Contexto:** segunda derrota da equipe sub-21 rubro-negra na competição; o próximo compromisso está marcado contra o Sesi Bauru, em 17/12.
+- **Ficha:** [[2026-12-12 - Flamengo x Realizar - pós-jogo Superliga B]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações.
