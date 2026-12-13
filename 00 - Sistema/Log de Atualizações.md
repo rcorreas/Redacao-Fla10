@@ -1281,3 +1281,13 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - **Resultado:** São José Basketball 81 x 80 Flamengo; partida decidida por cesta de João Guimarães nos segundos finais.
 - **Destaques:** Didi (21 pontos), Yago (17) e João Guimarães (15).
 - Alterações realizadas no GitHub, branch `main`. Sincronização do vault local do Obsidian não verificada.
+
+
+## 2026-12-12 — Publicação confirmada: Flamengo x Realizar (pós-jogo Superliga B Feminina)
+
+- O editor confirmou a publicação da matéria **“Flamengo perde para o Realizar por 3 sets a 1 na Superliga B Feminina”**.
+- **URL pública:** https://fla10.news/noticias/flamengo-perde-para-o-realizar-por-3-sets-a-1-na-superliga-b-feminina
+- Criada a ficha editorial `06 - Pautas/2026-12-12 - Flamengo x Realizar - pós-jogo Superliga B.md`, com status publicada, data, URL, resultado e contexto.
+- Atualizado o Painel de Pautas para registrar a publicação e encerrar a pauta.
+- **Resultado:** Realizar/FUPES 3 x 1 Flamengo, com parciais de 25/14, 21/25, 25/8 e 25/11, pela segunda rodada da Superliga B Feminina 2026/27.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo do portal não foi alterado por esta operação.
