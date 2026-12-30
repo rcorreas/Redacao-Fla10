@@ -2,7 +2,7 @@
 
 ## Programação do dia
 
-**Status geral:** uma pauta publicada e duas pautas ainda pendentes.
+**Status geral:** duas pautas publicadas e uma pauta ainda pendente.
 
 ### 1. Joaquín Papa e o desafio de preparar o Flamengo para uma temporada de calendário apertado
 - **Formato:** análise jornalística.
@@ -14,10 +14,11 @@
 
 ### 2. Novo gramado do Maracanã: o investimento de R$ 3 milhões e os efeitos para Flamengo e Fluminense
 - **Formato:** notícia.
-- **Status:** PAUTA PENDENTE — ainda não produzida nem publicada.
+- **Status:** PUBLICADA.
+- **URL:** https://fla10.news/noticias/maracana-recebe-investimento-de-r-3-milhoes-em-novo-gramado-e-flamengo-aposta-em-mudanca-estrutural-para-2027
 - **Pergunta central:** o que muda com a intervenção no gramado e quais são os impactos práticos para os clubes que administram e utilizam o estádio?
 - **Eixos de apuração:** valor e escopo do investimento, cronograma, tecnologia/material empregado, responsabilidades de gestão, calendário de jogos e eventuais efeitos operacionais.
-- **Controle editorial:** confirmar valor, obra, prazo e declarações em fontes oficiais antes da publicação. Não tratar estimativas como fatos.
+- **Controle editorial:** valor, cronograma e tecnologia foram abordados na matéria; manter a distinção entre investimento informado pela imprensa, características técnicas divulgadas e resultados que ainda dependem da utilização do campo.
 
 ### 3. Eduardo Barroca começa a construir sua relação com o elenco: o que muda na estrutura do futebol
 - **Formato:** notícia com análise de contexto.
