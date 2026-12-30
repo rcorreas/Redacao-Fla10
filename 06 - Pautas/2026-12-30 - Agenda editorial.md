@@ -2,7 +2,7 @@
 
 ## Programação do dia
 
-**Status geral:** duas pautas publicadas e uma pauta ainda pendente.
+**Status geral:** três pautas publicadas.
 
 ### 1. Joaquín Papa e o desafio de preparar o Flamengo para uma temporada de calendário apertado
 - **Formato:** análise jornalística.
@@ -20,12 +20,13 @@
 - **Eixos de apuração:** valor e escopo do investimento, cronograma, tecnologia/material empregado, responsabilidades de gestão, calendário de jogos e eventuais efeitos operacionais.
 - **Controle editorial:** valor, cronograma e tecnologia foram abordados na matéria; manter a distinção entre investimento informado pela imprensa, características técnicas divulgadas e resultados que ainda dependem da utilização do campo.
 
-### 3. Eduardo Barroca começa a construir sua relação com o elenco: o que muda na estrutura do futebol
+### 3. Eduardo Barroca e a construção de uma estrutura permanente para o futebol do Flamengo
 - **Formato:** notícia com análise de contexto.
-- **Status:** PAUTA PENDENTE — ainda não produzida nem publicada.
+- **Status:** PUBLICADA.
+- **URL:** https://fla10.news/noticias/eduardo-barroca-ganha-papel-estrategico-no-flamengo-o-desafio-e-criar-uma-estrutura-que-sobreviva-as-mudancas-de-treinador
 - **Pergunta central:** qual será o papel concreto de Barroca na estrutura do futebol e como sua atuação se relacionará com Joaquín Papa, Rodrigo Caio e os demais departamentos?
-- **Eixos de apuração:** atribuições formais, organograma, integração entre comissão técnica e gestão, transição base-profissional e rotina de trabalho.
-- **Controle editorial:** separar responsabilidades oficialmente definidas de interpretações sobre influência e poder de decisão; evitar repetir matérias já publicadas sobre a chegada de Barroca.
+- **Eixos abordados:** atribuições de coordenação técnica, integração entre base e profissional, scouting unificado, desenvolvimento individual dos atletas, comissão permanente, relação com Papa e continuidade institucional.
+- **Controle editorial:** separar responsabilidades oficialmente definidas de interpretações sobre influência e poder de decisão; a matéria destaca que a execução do novo modelo ainda precisará ser demonstrada na prática.
 
 ## Regras de execução
 - Debater e apurar cada pauta antes da redação.
